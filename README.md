@@ -2,13 +2,12 @@
 ## Grupo 5 - Clan-Team-Plora
 
 ## Enlaces:
-### Cuadernos:
--
+### Cuadernos: 
   - Coraima Medina:
   - Esteban Altero:
   - Carlos Luis Ramos:
   - Jose Luis Reina:
-- Informe:
-- Anexo-hallazgos:
-- registro-custodia:
-- Capturas: https://github.com/Nihilux-SP/afi-ud2-empleado-infiel/tree/main/capturas
+### Informe:
+### Anexo-hallazgos:
+### Registro-custodia:
+### Capturas: https://github.com/Nihilux-SP/afi-ud2-empleado-infiel/tree/main/capturas
