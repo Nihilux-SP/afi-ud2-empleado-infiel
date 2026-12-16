@@ -7,8 +7,7 @@
   - Esteban Altero:
   - Carlos Luis Ramos:
   - Jose Luis Reina:
-
 - Informe:
 - Anexo-hallazgos:
 - registro-custodia:
-- Capturas: 
+- Capturas: https://github.com/Nihilux-SP/afi-ud2-empleado-infiel/tree/main/capturas
